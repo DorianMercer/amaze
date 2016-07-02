@@ -1,0 +1,8 @@
+{
+  "name": "amaze",
+  "version": "0.1.0",
+  "description": "Maze generation and solving",
+  "main": "src/index.js",
+  "scripts": { "test": "node test/run.js" },
+  "license": "MIT"
+}
