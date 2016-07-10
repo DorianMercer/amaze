@@ -20,6 +20,7 @@ function solve(maze, start, end) {
       }
     }
   }
+  // unreachable end (never happens in a perfect maze, but be safe)
   if (!(end in prev)) return null;
   var path = [];
   var c = end;
