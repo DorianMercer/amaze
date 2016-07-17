@@ -1,8 +1,10 @@
 {
   "name": "amaze",
-  "version": "0.1.0",
-  "description": "Maze generation and solving",
+  "version": "1.0.0",
+  "description": "Reproducible maze generation (recursive backtracking) and BFS solving, zero dependencies",
   "main": "src/index.js",
+  "bin": { "amaze": "bin/amaze.js" },
   "scripts": { "test": "node test/run.js" },
+  "keywords": ["maze", "generator", "solver", "backtracking", "bfs"],
   "license": "MIT"
 }
